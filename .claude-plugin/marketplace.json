@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "storekit",
   "description": "Claude Code plugins for StoreKit. Connects Claude to the StoreKit MCP server over OAuth.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "owner": {
     "name": "StoreKit",
     "email": "mcp@storekit.com",
@@ -19,7 +19,7 @@
       "displayName": "storekit",
       "source": "./plugins/storekit",
       "description": "Your storekit account in Claude: sales, takings, orders, refunds, menus, guests and reviews, plus approved snoozes, discount codes and payment links. Sign in with your storekit dashboard login.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "StoreKit",
         "email": "mcp@storekit.com",
@@ -48,16 +48,6 @@
       ],
       "strict": true,
       "defaultEnabled": true,
-      "relevance": {
-        "topic": "StoreKit",
-        "signals": {
-          "hosts": [
-            "mcp.storekit.com",
-            "api.storekit.com",
-            "storekit.com"
-          ]
-        }
-      },
       "metadata": {
         "icon": "https://raw.githubusercontent.com/store-kit/claude-plugin/main/assets/icon.png",
         "logo": "https://ucarecdn.com/20d662e7-f923-4257-abce-3cb8e7db1d7e/-/format/auto/",

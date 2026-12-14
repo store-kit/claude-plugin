@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "storekit",
   "displayName": "storekit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Ask Claude about sales, takings, orders, refunds, menus, guests and reviews across your storekit stores, and make approved changes like snoozes, discount codes and payment links. Includes a storekit manager skill and four ready-made commands.",
   "author": {
     "name": "StoreKit",

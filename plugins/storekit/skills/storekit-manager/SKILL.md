@@ -11,7 +11,7 @@ Every tool is scoped to the stores the user's storekit login can see. If a tool 
 
 ## Before answering
 
-- Call `list-venues` first when the question names a store or you don't yet know the account's stores. Match store names loosely ("Soho" → "Review Kitchen Soho"). If more than one store matches, ask which one.
+- `list-venues` lists the account's stores and their IDs. Use it when you need a store's ID and don't have it yet. Match store names loosely ("Soho" → "Review Kitchen Soho"). If more than one store matches, ask which one.
 - If the account has stores in more than one currency, tools that total money need a single store. Ask which store, or answer one store at a time.
 - Use each store's own timezone and its local calendar days. "Today", "yesterday", "this weekend" and "last week" mean whole local days at that store. State the dates you used.
 - Read results' `meta.warnings`. If a date range was clipped or something was defaulted, say so in one short line.
