@@ -22,17 +22,15 @@ In Claude Code and Cowork, run them as `/storekit:weekly-review` and so on. In C
 
 ## Connect
 
-In Claude, add **storekit** from Customize > Plugins. In Claude Code, run:
+After adding the plugin, open its Connectors tab, connect **storekit** and sign in with your storekit dashboard login over OAuth. Claude only sees the stores and data that login can see in the dashboard.
 
-```
-/plugin install storekit --marketplace store-kit/claude-plugin
-```
+## Data
 
-After adding the plugin, open its Connectors tab, connect **storekit** and sign in with your storekit dashboard login. Claude only sees the stores and data that login can see in the dashboard. In Claude Code, run `/mcp`, pick **storekit** and select **Authenticate**.
+The plugin sends your requests to your storekit account through the declared connector at `https://mcp.storekit.com/mcp`. It runs no local code and stores nothing itself.
 
 ## What Claude can change
 
-Claude can create discount codes and payment links, snooze and unsnooze menu items, snooze and reopen a store, and edit a menu item's name, description or "popular" flag. It asks you to approve each change first. It can't refund, cancel or capture orders, or change prices, settings, users or payouts.
+Claude can create and update discount codes and store notices, create payment links, snooze and unsnooze menu items and categories, snooze and reopen a store, and edit a menu item's name, description, price or "popular" flag. It asks you to approve each change first. It can't refund, cancel or capture orders, or change store settings, users or payouts.
 
 ## Support
 
