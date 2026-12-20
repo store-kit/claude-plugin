@@ -5,7 +5,7 @@ argument-hint: "[e.g. 10% off this weekend at Soho]"
 
 Set up a discount code using the storekit-manager skill. $ARGUMENTS
 
-1. Call `list-venues` and `list-discount-codes`. Check the code the user wants doesn't already exist, and mention any similar code that is still running.
+1. Identify the target stores (use `list-venues` if you do not already have their venue IDs) and check existing codes with `list-discount-codes` so the requested code doesn't already exist, noting any similar active code.
 2. Work out, asking only for what's missing:
    - the code (it is saved in lower case)
    - the type: a percentage off, a fixed amount off, buy one get one free, or free delivery

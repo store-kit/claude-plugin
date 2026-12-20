@@ -5,7 +5,7 @@ argument-hint: "[store name or 'last week']"
 
 Give the user a weekly trading review using the storekit-manager skill. $ARGUMENTS
 
-1. Call `list-venues`. If the user named a store, review that store only. Otherwise review every store, one at a time if they use different currencies.
+1. Identify the target stores (use `list-venues` if you do not already have their venue IDs). If the user named a store, review that store only. Otherwise review every store, one at a time if they use different currencies.
 2. Use the last seven whole local days ending yesterday, unless the user asked for a different week. State the dates.
 3. For each store, call `get-order-stats` for orders, revenue and average order value against the previous seven days, and `list-top-products` for the top five products.
 4. Call `get-feedback-summary` for the same week.
