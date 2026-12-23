@@ -1,5 +1,5 @@
 ---
-description: Set up a storekit discount code, checking existing codes first and confirming every detail before it goes live
+description: Set up a storekit discount code, checking existing codes and reviewing details before creating it
 argument-hint: "[e.g. 10% off this weekend at Soho]"
 ---
 
