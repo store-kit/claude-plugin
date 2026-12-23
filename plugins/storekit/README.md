@@ -2,7 +2,7 @@
 
 Ask Claude about your storekit restaurants and stores in plain English, and make quick changes during service.
 
-The plugin connects Claude to the storekit connector at `https://mcp.storekit.com/mcp` and adds a storekit manager skill. The skill tells Claude which report answers which question, how to read amounts and dates, how to handle guests' personal details, and to read every change back to you before making it.
+The plugin connects Claude to the storekit connector at `https://mcp.storekit.com/mcp` and adds a storekit manager skill. The skill explains which report answers which question, how to read amounts and dates, and how to handle guests' personal details.
 
 ## What you can ask
 
@@ -26,11 +26,11 @@ After adding the plugin, open its Connectors tab, connect **storekit** and sign 
 
 ## Data
 
-The plugin sends your requests to your storekit account through the declared connector at `https://mcp.storekit.com/mcp`. It runs no local code and stores nothing itself.
+The plugin sends your requests to your storekit account through the declared connector at `https://mcp.storekit.com/mcp`. Write tools persist changes to your live storekit account, and the server records operational and usage logs.
 
 ## What Claude can change
 
-Claude can create and update discount codes and store notices, create payment links, snooze and unsnooze menu items and categories, snooze and reopen a store, and edit a menu item's name, description, price or "popular" flag. It asks you to approve each change first. It can't refund, cancel or capture orders, or change store settings, users or payouts.
+Claude can create and update discount codes and store notices, create payment links, snooze and unsnooze menu items and categories, snooze and reopen a store, and edit a menu item's name, description, price or "popular" flag. Write tools take effect immediately on your live storekit account when called (confirmation prompts depend on your Claude tool permission settings). The connector has no tools to refund, cancel or capture orders, or to manage users or payouts.
 
 ## Support
 
