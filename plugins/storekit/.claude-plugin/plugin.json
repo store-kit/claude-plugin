@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "storekit",
   "displayName": "storekit",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "icon": "./.claude-plugin/icon.png",
   "description": "Ask Claude about sales, takings, orders, refunds, menus, guests and reviews across your storekit stores, and manage snoozes, menu items, discount codes, store notices and payment links. Includes a storekit manager skill and four ready-made commands.",
   "author": {
@@ -23,7 +23,6 @@
     "oauth"
   ],
   "defaultEnabled": true,
-  "mcpServers": "./.mcp.json",
   "skills": "./skills/",
   "commands": "./commands/",
   "privacyPolicyUrl": "https://storekit.com/privacy-policy"
